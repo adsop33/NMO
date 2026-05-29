@@ -1,0 +1,8284 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "448565",
+        "Cluster_ID": 42,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.00984,
+          52.18399200000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585259",
+        "Cluster_ID": 59,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.958327,
+          52.296226
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585263",
+        "Cluster_ID": 55,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.929556,
+          52.29097399999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585265",
+        "Cluster_ID": 59,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.950369999999996,
+          52.290173
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585267",
+        "Cluster_ID": 55,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.940561,
+          52.285914
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585269",
+        "Cluster_ID": 38,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.940959,
+          52.23368199999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585271",
+        "Cluster_ID": 55,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.949887,
+          52.281627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585273",
+        "Cluster_ID": 55,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.94813,
+          52.276877
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585275",
+        "Cluster_ID": 55,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.961667,
+          52.276157000000005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585278",
+        "Cluster_ID": 39,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.985734,
+          52.277729
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585280",
+        "Cluster_ID": 58,
+        "bikeRacks": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.168017,
+          52.25300099999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585281",
+        "Cluster_ID": 24,
+        "bikeRacks": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.932627,
+          52.27094099999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585283",
+        "Cluster_ID": 24,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.950418,
+          52.27064399999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585284",
+        "Cluster_ID": 34,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.97271,
+          52.271419999999985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585285",
+        "Cluster_ID": 34,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.983366,
+          52.269408
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585286",
+        "Cluster_ID": 34,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.963703,
+          52.26686200000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585288",
+        "Cluster_ID": 34,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.972318,
+          52.26439800000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585289",
+        "Cluster_ID": 56,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.002067,
+          52.26787499999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585291",
+        "Cluster_ID": 34,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.980255,
+          52.262404999999994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585296",
+        "Cluster_ID": 0,
+        "bikeRacks": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.189258,
+          52.247163
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585297",
+        "Cluster_ID": 34,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.9896,
+          52.26450199999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585299",
+        "Cluster_ID": 50,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.898614,
+          52.258245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585301",
+        "Cluster_ID": 50,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.923923,
+          52.260895000000005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585304",
+        "Cluster_ID": 50,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.932336999999997,
+          52.25758999999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585305",
+        "Cluster_ID": 34,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.960551,
+          52.259323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585306",
+        "Cluster_ID": 34,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.968231,
+          52.256314999999994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585307",
+        "Cluster_ID": 34,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.970964,
+          52.25862200000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585308",
+        "Cluster_ID": 56,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.979874,
+          52.25359399999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585311",
+        "Cluster_ID": 56,
+        "bikeRacks": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.994498,
+          52.25760199999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585313",
+        "Cluster_ID": 50,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.913638,
+          52.25262600000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585315",
+        "Cluster_ID": 38,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.942922,
+          52.24659499999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585317",
+        "Cluster_ID": 54,
+        "bikeRacks": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.956759,
+          52.22762199999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585319",
+        "Cluster_ID": 37,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.962463,
+          52.246037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585321",
+        "Cluster_ID": 56,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.985705,
+          52.25147099999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585323",
+        "Cluster_ID": 56,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.991379,
+          52.253212999999995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585326",
+        "Cluster_ID": 56,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.998085,
+          52.25415999999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585327",
+        "Cluster_ID": 36,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.009982,
+          52.255877
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585328",
+        "Cluster_ID": 18,
+        "bikeRacks": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.205074,
+          52.159678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585330",
+        "Cluster_ID": 29,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.977868,
+          52.244113999999996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585333",
+        "Cluster_ID": 8,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.983458,
+          52.248553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585334",
+        "Cluster_ID": 8,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.985394000000003,
+          52.246098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585335",
+        "Cluster_ID": 8,
+        "bikeRacks": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.989516,
+          52.24701700000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585337",
+        "Cluster_ID": 8,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.994892,
+          52.249051999999985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585338",
+        "Cluster_ID": 46,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.191126,
+          52.20743800000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585340",
+        "Cluster_ID": 21,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.002749,
+          52.251549
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585341",
+        "Cluster_ID": 21,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.005578,
+          52.248861999999995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585342",
+        "Cluster_ID": 36,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.009334,
+          52.25411199999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585344",
+        "Cluster_ID": 9,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.093295,
+          52.22601600000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585345",
+        "Cluster_ID": 62,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.913805,
+          52.239503
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585346",
+        "Cluster_ID": 38,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.942309,
+          52.239540999999996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585349",
+        "Cluster_ID": 58,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.177609,
+          52.262273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585351",
+        "Cluster_ID": 37,
+        "bikeRacks": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.972332,
+          52.236881
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585352",
+        "Cluster_ID": 29,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.980379,
+          52.242887999999994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585353",
+        "Cluster_ID": 29,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.98316,
+          52.24108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585354",
+        "Cluster_ID": 8,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.987351,
+          52.24354499999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585356",
+        "Cluster_ID": 8,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.99177,
+          52.24457699999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585358",
+        "Cluster_ID": 62,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.91509,
+          52.22868
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585360",
+        "Cluster_ID": 38,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.934782,
+          52.234223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585364",
+        "Cluster_ID": 29,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.987728,
+          52.240162000000005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585367",
+        "Cluster_ID": 8,
+        "bikeRacks": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.993004,
+          52.242178
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585368",
+        "Cluster_ID": 26,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.966339,
+          52.218453999999994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585369",
+        "Cluster_ID": 21,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.001294,
+          52.24494700000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585370",
+        "Cluster_ID": 21,
+        "bikeRacks": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.001627,
+          52.244229
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585371",
+        "Cluster_ID": 21,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.006692,
+          52.243570999999996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585373",
+        "Cluster_ID": 41,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.101847,
+          52.24696999999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585377",
+        "Cluster_ID": 21,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.011305,
+          52.24652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585378",
+        "Cluster_ID": 21,
+        "bikeRacks": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.014079999999996,
+          52.243597
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585379",
+        "Cluster_ID": 21,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.017499,
+          52.246559999999995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585380",
+        "Cluster_ID": 54,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.917589,
+          52.22059099999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585381",
+        "Cluster_ID": 54,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.945489,
+          52.22493399999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585385",
+        "Cluster_ID": 1,
+        "bikeRacks": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.223207,
+          52.222880999999994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585387",
+        "Cluster_ID": 37,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.955493,
+          52.23766200000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585389",
+        "Cluster_ID": 37,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.965197,
+          52.233341
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585391",
+        "Cluster_ID": 16,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.969639,
+          52.22852199999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585394",
+        "Cluster_ID": 16,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.97843,
+          52.22898
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585396",
+        "Cluster_ID": 16,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.980406,
+          52.232987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585398",
+        "Cluster_ID": 16,
+        "bikeRacks": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.983223,
+          52.229707
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585400",
+        "Cluster_ID": 37,
+        "bikeRacks": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.965578,
+          52.23734
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585401",
+        "Cluster_ID": 29,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.988849,
+          52.23731399999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585402",
+        "Cluster_ID": 29,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.990512,
+          52.234494999999995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585405",
+        "Cluster_ID": 29,
+        "bikeRacks": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.995731,
+          52.238665999999995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585406",
+        "Cluster_ID": 29,
+        "bikeRacks": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.996607,
+          52.23571499999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585408",
+        "Cluster_ID": 14,
+        "bikeRacks": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.997123,
+          52.232627999999984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585410",
+        "Cluster_ID": 29,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.000301,
+          52.23957099999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585412",
+        "Cluster_ID": 6,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.002811,
+          52.23373
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585413",
+        "Cluster_ID": 6,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.003731,
+          52.235858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585416",
+        "Cluster_ID": 6,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.006791,
+          52.238433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585417",
+        "Cluster_ID": 54,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.931780000000003,
+          52.22156999999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585419",
+        "Cluster_ID": 6,
+        "bikeRacks": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.008976,
+          52.23486799999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585420",
+        "Cluster_ID": 6,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.011929,
+          52.23970099999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585422",
+        "Cluster_ID": 6,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.013565,
+          52.235910999999994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585425",
+        "Cluster_ID": 11,
+        "bikeRacks": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.017543,
+          52.236883999999996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585429",
+        "Cluster_ID": 11,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.018401,
+          52.23829799999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585430",
+        "Cluster_ID": 11,
+        "bikeRacks": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.024259,
+          52.241907
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585431",
+        "Cluster_ID": 11,
+        "bikeRacks": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.028205,
+          52.241306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585432",
+        "Cluster_ID": 43,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.062015,
+          52.175434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585433",
+        "Cluster_ID": 14,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.993996,
+          52.22983000000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585435",
+        "Cluster_ID": 14,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.999486,
+          52.230194000000004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585438",
+        "Cluster_ID": 14,
+        "bikeRacks": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.003676,
+          52.23097799999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585442",
+        "Cluster_ID": 6,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.010179,
+          52.23293400000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585445",
+        "Cluster_ID": 19,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.016738000000004,
+          52.231055999999995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585446",
+        "Cluster_ID": 59,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.944576,
+          52.29510599999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585447",
+        "Cluster_ID": 61,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.000138,
+          52.315243999999986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585450",
+        "Cluster_ID": 11,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.025649000000005,
+          52.237593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585452",
+        "Cluster_ID": 44,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.027245,
+          52.29388900000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585453",
+        "Cluster_ID": 26,
+        "bikeRacks": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.979201,
+          52.22205999999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585455",
+        "Cluster_ID": 26,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.986629,
+          52.222216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585457",
+        "Cluster_ID": 14,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.989825,
+          52.225334999999994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585460",
+        "Cluster_ID": 14,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.996131,
+          52.22625999999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585462",
+        "Cluster_ID": 14,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.997524,
+          52.224146000000005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585464",
+        "Cluster_ID": 2,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.087655,
+          52.116249999999994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585466",
+        "Cluster_ID": 15,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.035691,
+          52.254294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585467",
+        "Cluster_ID": 14,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.004899,
+          52.228102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585469",
+        "Cluster_ID": 14,
+        "bikeRacks": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.005454,
+          52.22904599999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585470",
+        "Cluster_ID": 14,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.006754,
+          52.225933999999995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585472",
+        "Cluster_ID": 19,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.010973,
+          52.229939
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585473",
+        "Cluster_ID": 19,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.011579,
+          52.229286
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585476",
+        "Cluster_ID": 25,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.048282,
+          52.291748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585477",
+        "Cluster_ID": 19,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.013571,
+          52.226288
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585492",
+        "Cluster_ID": 19,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.017897,
+          52.228266000000005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585695",
+        "Cluster_ID": 11,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.026118000000004,
+          52.233239999999995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585699",
+        "Cluster_ID": 13,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.030033,
+          52.23401899999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585704",
+        "Cluster_ID": 13,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.034099,
+          52.234788
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585708",
+        "Cluster_ID": 19,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.030369,
+          52.230141
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585711",
+        "Cluster_ID": 26,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.971361,
+          52.217217999999995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585712",
+        "Cluster_ID": 26,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.977596000000002,
+          52.21786300000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585714",
+        "Cluster_ID": 26,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.982816000000003,
+          52.217915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585716",
+        "Cluster_ID": 26,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.987948,
+          52.21664100000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585717",
+        "Cluster_ID": 38,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.931161,
+          52.240162999999995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585720",
+        "Cluster_ID": 20,
+        "bikeRacks": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.004555,
+          52.22067599999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585721",
+        "Cluster_ID": 20,
+        "bikeRacks": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.004886,
+          52.216651
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585722",
+        "Cluster_ID": 20,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.00811,
+          52.222683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585724",
+        "Cluster_ID": 20,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.011682,
+          52.219916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585727",
+        "Cluster_ID": 19,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.012852,
+          52.223502999999994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585728",
+        "Cluster_ID": 20,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.014295,
+          52.217486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585729",
+        "Cluster_ID": 52,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.062266,
+          52.28347600000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585731",
+        "Cluster_ID": 20,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.017846,
+          52.22022899999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585735",
+        "Cluster_ID": 19,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.015821,
+          52.22294300000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585737",
+        "Cluster_ID": 19,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.020786,
+          52.223815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585738",
+        "Cluster_ID": 20,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.022464,
+          52.21840399999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585742",
+        "Cluster_ID": 50,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.92013,
+          52.24881899999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585747",
+        "Cluster_ID": 7,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.034387,
+          52.22211300000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585748",
+        "Cluster_ID": 31,
+        "bikeRacks": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.044296,
+          52.227712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585749",
+        "Cluster_ID": 49,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.975913,
+          52.210971
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585750",
+        "Cluster_ID": 18,
+        "bikeRacks": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.216018,
+          52.162519
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585762",
+        "Cluster_ID": 49,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.984756,
+          52.210772000000006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585764",
+        "Cluster_ID": 40,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.003437000000005,
+          52.21267099999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585766",
+        "Cluster_ID": 20,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.01997,
+          52.21691
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585770",
+        "Cluster_ID": 49,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.96311,
+          52.208386000000004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585771",
+        "Cluster_ID": 49,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.97024,
+          52.206039999999994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585772",
+        "Cluster_ID": 49,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.985098,
+          52.20519699999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585774",
+        "Cluster_ID": 40,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.998929,
+          52.205801999999984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585776",
+        "Cluster_ID": 40,
+        "bikeRacks": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.006779,
+          52.20991599999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585779",
+        "Cluster_ID": 20,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.021057,
+          52.213238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585781",
+        "Cluster_ID": 49,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.965252,
+          52.198639
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585782",
+        "Cluster_ID": 49,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.98209,
+          52.201765
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585785",
+        "Cluster_ID": 33,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.983372,
+          52.198136999999996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585787",
+        "Cluster_ID": 40,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.999690000000005,
+          52.20177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585788",
+        "Cluster_ID": 40,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.014427999999995,
+          52.20426399999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585789",
+        "Cluster_ID": 40,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.023103,
+          52.20551799999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585790",
+        "Cluster_ID": 32,
+        "bikeRacks": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.162012,
+          52.219459
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585791",
+        "Cluster_ID": 51,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.047833,
+          52.207727999999996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585794",
+        "Cluster_ID": 33,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.991443,
+          52.193813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585799",
+        "Cluster_ID": 40,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.012138,
+          52.19941599999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585800",
+        "Cluster_ID": 40,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.024098,
+          52.199505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585802",
+        "Cluster_ID": 51,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.036893,
+          52.201936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585804",
+        "Cluster_ID": 51,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.05095,
+          52.199845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585807",
+        "Cluster_ID": 57,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.868969,
+          52.19167800000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585808",
+        "Cluster_ID": 57,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.884935,
+          52.19604699999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585809",
+        "Cluster_ID": 57,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.890648,
+          52.186994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585811",
+        "Cluster_ID": 43,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.068535,
+          52.18147400000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585814",
+        "Cluster_ID": 57,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.899944,
+          52.190637999999986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585817",
+        "Cluster_ID": 59,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.929504000000005,
+          52.302867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585820",
+        "Cluster_ID": 53,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.915914,
+          52.20564399999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585821",
+        "Cluster_ID": 53,
+        "bikeRacks": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.935315,
+          52.201215999999995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585824",
+        "Cluster_ID": 49,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.959666,
+          52.19247099999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585825",
+        "Cluster_ID": 41,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.113097,
+          52.236521999999994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585827",
+        "Cluster_ID": 42,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.017589,
+          52.188896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585830",
+        "Cluster_ID": 42,
+        "bikeRacks": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.02538,
+          52.18648
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585835",
+        "Cluster_ID": 51,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.049883,
+          52.188286000000005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585837",
+        "Cluster_ID": 47,
+        "bikeRacks": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.001639000000004,
+          52.178777000000004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585838",
+        "Cluster_ID": 42,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.023577,
+          52.180820000000004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585839",
+        "Cluster_ID": 43,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.049562,
+          52.17791600000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585843",
+        "Cluster_ID": 58,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.157396000000002,
+          52.257579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585844",
+        "Cluster_ID": 47,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.99584,
+          52.170182
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585846",
+        "Cluster_ID": 42,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.005914,
+          52.171049999999994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585848",
+        "Cluster_ID": 42,
+        "bikeRacks": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.012881,
+          52.17443499999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585850",
+        "Cluster_ID": 42,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.025731,
+          52.17331299999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585853",
+        "Cluster_ID": 58,
+        "bikeRacks": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.15805,
+          52.256710999999996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585856",
+        "Cluster_ID": 23,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.073689,
+          52.155438999999994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585860",
+        "Cluster_ID": 23,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.083933,
+          52.16558799999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585863",
+        "Cluster_ID": 10,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.10925,
+          52.16479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585868",
+        "Cluster_ID": 23,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.072325,
+          52.16062599999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585871",
+        "Cluster_ID": 57,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.887875,
+          52.206210999999996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585872",
+        "Cluster_ID": 23,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.086449,
+          52.15937399999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585873",
+        "Cluster_ID": 24,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.942087,
+          52.269484
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585875",
+        "Cluster_ID": 45,
+        "bikeRacks": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.028076,
+          52.162258
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585876",
+        "Cluster_ID": 45,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.038381,
+          52.162401
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585880",
+        "Cluster_ID": 32,
+        "bikeRacks": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.149214,
+          52.22305399999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585883",
+        "Cluster_ID": 45,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.03384,
+          52.156867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585885",
+        "Cluster_ID": 45,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.044008,
+          52.15728899999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585888",
+        "Cluster_ID": 63,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.018196,
+          52.153378
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585893",
+        "Cluster_ID": 45,
+        "bikeRacks": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.033253,
+          52.14950600000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585894",
+        "Cluster_ID": 17,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.224155,
+          52.253523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585897",
+        "Cluster_ID": 45,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.045336,
+          52.14931099999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585899",
+        "Cluster_ID": 45,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.056392,
+          52.152232999999995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585901",
+        "Cluster_ID": 45,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.038362,
+          52.14272
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585902",
+        "Cluster_ID": 45,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.044813,
+          52.14273500000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585904",
+        "Cluster_ID": 28,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.050553000000004,
+          52.13760399999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585905",
+        "Cluster_ID": 28,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.056819,
+          52.140391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585906",
+        "Cluster_ID": 28,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.066076,
+          52.142018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585908",
+        "Cluster_ID": 28,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.056155999999998,
+          52.131433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585911",
+        "Cluster_ID": 60,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.94184,
+          52.332605
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585913",
+        "Cluster_ID": 28,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.06548,
+          52.13109299999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585916",
+        "Cluster_ID": 28,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.074796,
+          52.133264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585917",
+        "Cluster_ID": 48,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.056547,
+          52.324196
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585919",
+        "Cluster_ID": 62,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.897887,
+          52.220788999999996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585920",
+        "Cluster_ID": 60,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.944811,
+          52.322698
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585921",
+        "Cluster_ID": 51,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.066342,
+          52.20876299999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585922",
+        "Cluster_ID": 60,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.971296,
+          52.32112699999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585924",
+        "Cluster_ID": 60,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.965532,
+          52.313298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585925",
+        "Cluster_ID": 61,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.989167,
+          52.30319799999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585926",
+        "Cluster_ID": 60,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.951710000000002,
+          52.316765
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585928",
+        "Cluster_ID": 25,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.042527,
+          52.300027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585929",
+        "Cluster_ID": 36,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.030544,
+          52.26138099999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585931",
+        "Cluster_ID": 62,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.912148,
+          52.24250200000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585932",
+        "Cluster_ID": 25,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.040962,
+          52.292359
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585934",
+        "Cluster_ID": 25,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.056987000000003,
+          52.292431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585936",
+        "Cluster_ID": 44,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.021383,
+          52.287806999999994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585937",
+        "Cluster_ID": 44,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.031009,
+          52.288592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585938",
+        "Cluster_ID": 52,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.07535,
+          52.28666200000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585939",
+        "Cluster_ID": 44,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.025853,
+          52.281231
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585941",
+        "Cluster_ID": 17,
+        "bikeRacks": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.223424,
+          52.246276
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585942",
+        "Cluster_ID": 52,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.056083,
+          52.275799000000006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585945",
+        "Cluster_ID": 52,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.043095,
+          52.273679
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585947",
+        "Cluster_ID": 52,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.051283999999995,
+          52.269795
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585951",
+        "Cluster_ID": 52,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.06321,
+          52.272602000000006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585953",
+        "Cluster_ID": 52,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.07698,
+          52.27347
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585954",
+        "Cluster_ID": 52,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.058568000000005,
+          52.26688899999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585955",
+        "Cluster_ID": 36,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.015574,
+          52.261437
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585956",
+        "Cluster_ID": 36,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.021278,
+          52.26318199999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585958",
+        "Cluster_ID": 36,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.02618,
+          52.26421
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585960",
+        "Cluster_ID": 36,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.031197,
+          52.26549899999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585961",
+        "Cluster_ID": 52,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.037949,
+          52.269040999999994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585963",
+        "Cluster_ID": 36,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.026144,
+          52.259066
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585968",
+        "Cluster_ID": 15,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.02328,
+          52.25385099999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585971",
+        "Cluster_ID": 36,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.029537999999995,
+          52.256355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585972",
+        "Cluster_ID": 12,
+        "bikeRacks": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.037614,
+          52.26144899999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585974",
+        "Cluster_ID": 39,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.978694,
+          52.28793999999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585975",
+        "Cluster_ID": 12,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.03537,
+          52.25839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585978",
+        "Cluster_ID": 35,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.081368,
+          52.23553400000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585981",
+        "Cluster_ID": 15,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.030388,
+          52.25242499999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585982",
+        "Cluster_ID": 58,
+        "bikeRacks": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.169537,
+          52.264811
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585983",
+        "Cluster_ID": 12,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.03998,
+          52.257958
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585984",
+        "Cluster_ID": 37,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.9568,
+          52.247584999999994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585985",
+        "Cluster_ID": 15,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.035361,
+          52.25157699999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585987",
+        "Cluster_ID": 15,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.031117,
+          52.250633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585990",
+        "Cluster_ID": 15,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.038137,
+          52.25208799999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585992",
+        "Cluster_ID": 41,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.126986,
+          52.23393
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585994",
+        "Cluster_ID": 30,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.049793,
+          52.255882
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585995",
+        "Cluster_ID": 30,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.0529,
+          52.25965
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585996",
+        "Cluster_ID": 30,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.058534,
+          52.25835099999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2585997",
+        "Cluster_ID": 30,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.042911,
+          52.24986500000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2586000",
+        "Cluster_ID": 30,
+        "bikeRacks": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.051033,
+          52.25274499999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2586001",
+        "Cluster_ID": 30,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.042731,
+          52.247313999999996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2586003",
+        "Cluster_ID": 30,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.047646,
+          52.24723099999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2586005",
+        "Cluster_ID": 30,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.056658,
+          52.24713599999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2586009",
+        "Cluster_ID": 35,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.06868,
+          52.2464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2586011",
+        "Cluster_ID": 35,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.077598,
+          52.25039999999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2586012",
+        "Cluster_ID": 12,
+        "bikeRacks": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.041538,
+          52.260429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2586014",
+        "Cluster_ID": 13,
+        "bikeRacks": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.043758,
+          52.237207999999995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2586018",
+        "Cluster_ID": 31,
+        "bikeRacks": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.050845,
+          52.23873300000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2586019",
+        "Cluster_ID": 35,
+        "bikeRacks": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.07116,
+          52.242281000000006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2586021",
+        "Cluster_ID": 35,
+        "bikeRacks": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.083806,
+          52.24456399999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2586022",
+        "Cluster_ID": 31,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.053651,
+          52.234745
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2586024",
+        "Cluster_ID": 31,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.064774,
+          52.23659800000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2586026",
+        "Cluster_ID": 41,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.102494,
+          52.24268499999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2586028",
+        "Cluster_ID": 41,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.120087000000005,
+          52.237559
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2586030",
+        "Cluster_ID": 31,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.060062,
+          52.22585
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2586031",
+        "Cluster_ID": 12,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.046161,
+          52.263298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2586032",
+        "Cluster_ID": 31,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.067948,
+          52.230087999999995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2586034",
+        "Cluster_ID": 41,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.09975,
+          52.23483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2586037",
+        "Cluster_ID": 31,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.071289,
+          52.225197
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2586039",
+        "Cluster_ID": 9,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.10133,
+          52.223494999999986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2586042",
+        "Cluster_ID": 9,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.094524,
+          52.229435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2586044",
+        "Cluster_ID": 41,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.10624,
+          52.22973999999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2586045",
+        "Cluster_ID": 9,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.090726,
+          52.22230700000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2586268",
+        "Cluster_ID": 11,
+        "bikeRacks": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.016717000000003,
+          52.23937999999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2681601",
+        "Cluster_ID": 56,
+        "bikeRacks": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.984343,
+          52.25574
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "2681672",
+        "Cluster_ID": 38,
+        "bikeRacks": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.929213,
+          52.241493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "3110680",
+        "Cluster_ID": 35,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.092105,
+          52.249683999999995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "3318614",
+        "Cluster_ID": 54,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.942745,
+          52.227229
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "3318682",
+        "Cluster_ID": 33,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.982139,
+          52.194579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "3470029",
+        "Cluster_ID": 55,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.958925,
+          52.28103899999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "4215025",
+        "Cluster_ID": 21,
+        "bikeRacks": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.019663,
+          52.247972
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "4313700",
+        "Cluster_ID": 61,
+        "bikeRacks": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.008012,
+          52.320309
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "4393742",
+        "Cluster_ID": 13,
+        "bikeRacks": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.031269,
+          52.23920499999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "4585378",
+        "Cluster_ID": 33,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.002554,
+          52.195747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "8746360",
+        "Cluster_ID": 47,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.992429,
+          52.181135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "18751910",
+        "Cluster_ID": 47,
+        "bikeRacks": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.991542,
+          52.183037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "44581598",
+        "Cluster_ID": 50,
+        "bikeRacks": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.91931,
+          52.25763100000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "44583449",
+        "Cluster_ID": 46,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.168801,
+          52.205017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "44583483",
+        "Cluster_ID": 55,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.923405,
+          52.281063
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "48372123",
+        "Cluster_ID": 53,
+        "bikeRacks": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.946434,
+          52.208711
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "52488396",
+        "Cluster_ID": 16,
+        "bikeRacks": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.98569,
+          52.22988699999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "145175382",
+        "Cluster_ID": 22,
+        "bikeRacks": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.147235,
+          52.23828
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "163208604",
+        "Cluster_ID": 58,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.149855,
+          52.271148
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "172293631",
+        "Cluster_ID": 43,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.041258,
+          52.17034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "172294162",
+        "Cluster_ID": 47,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.992412,
+          52.16369999999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "172295073",
+        "Cluster_ID": 63,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.018331,
+          52.13247899999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181013001",
+        "Cluster_ID": 55,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.96508,
+          52.282178
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181027943",
+        "Cluster_ID": 5,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.803693000000003,
+          52.29455600000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181083059",
+        "Cluster_ID": 48,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.062593,
+          52.310804
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181142501",
+        "Cluster_ID": 13,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.034262,
+          52.238747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181147206",
+        "Cluster_ID": 35,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.080371,
+          52.23866199999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181222602",
+        "Cluster_ID": 41,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.107789,
+          52.24934199999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181225268",
+        "Cluster_ID": 31,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.051782,
+          52.22848
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181256395",
+        "Cluster_ID": 32,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.140828999999997,
+          52.22486199999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181266047",
+        "Cluster_ID": 57,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.901082,
+          52.19421299999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181284691",
+        "Cluster_ID": 10,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.11556,
+          52.16912399999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181286164",
+        "Cluster_ID": 36,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.011758,
+          52.255356
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181286372",
+        "Cluster_ID": 48,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.061796,
+          52.309836
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181362444",
+        "Cluster_ID": 57,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.901136,
+          52.194004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181376605",
+        "Cluster_ID": 60,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.937924,
+          52.322853
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181396631",
+        "Cluster_ID": 27,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.081804,
+          52.294563999999994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181401829",
+        "Cluster_ID": 31,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.051542,
+          52.22884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181404124",
+        "Cluster_ID": 33,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.987082000000004,
+          52.19183600000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181414805",
+        "Cluster_ID": 32,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.151167,
+          52.214226999999994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181415783",
+        "Cluster_ID": 7,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.036687,
+          52.222418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181415954",
+        "Cluster_ID": 27,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.087269,
+          52.302987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181421966",
+        "Cluster_ID": 35,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.085576,
+          52.233751
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181422612",
+        "Cluster_ID": 55,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.942258,
+          52.28341299999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181422637",
+        "Cluster_ID": 48,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.062367,
+          52.31550199999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181422647",
+        "Cluster_ID": 3,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.882173000000005,
+          52.294288999999985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181423211",
+        "Cluster_ID": 48,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.069662,
+          52.31198699999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181425226",
+        "Cluster_ID": 41,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.105416,
+          52.23674200000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181426783",
+        "Cluster_ID": 7,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.0332,
+          52.217448999999995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181431890",
+        "Cluster_ID": 38,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.946009,
+          52.240004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181433933",
+        "Cluster_ID": 44,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.021098,
+          52.301489
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181435180",
+        "Cluster_ID": 62,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.90586,
+          52.232587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181436317",
+        "Cluster_ID": 30,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.056571,
+          52.25892399999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181438302",
+        "Cluster_ID": 38,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.938351,
+          52.25139099999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181446812",
+        "Cluster_ID": 34,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.979387,
+          52.266098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181452781",
+        "Cluster_ID": 51,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.045138,
+          52.20222699999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181455514",
+        "Cluster_ID": 21,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.999927,
+          52.24454199999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181457023",
+        "Cluster_ID": 47,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.989702,
+          52.18546700000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181463880",
+        "Cluster_ID": 47,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.990698,
+          52.180276000000006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181473317",
+        "Cluster_ID": 5,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.803904,
+          52.29472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181474095",
+        "Cluster_ID": 52,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.057702000000003,
+          52.271031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181474486",
+        "Cluster_ID": 44,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.024342000000004,
+          52.29836399999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181479376",
+        "Cluster_ID": 48,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.07802,
+          52.310636
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181482772",
+        "Cluster_ID": 30,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.043284,
+          52.254533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181482916",
+        "Cluster_ID": 13,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.03358,
+          52.238044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181483406",
+        "Cluster_ID": 11,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.023082,
+          52.234244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181483808",
+        "Cluster_ID": 11,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.022144,
+          52.236436000000005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181484151",
+        "Cluster_ID": 19,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.023567,
+          52.227956000000006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181486384",
+        "Cluster_ID": 45,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.029387,
+          52.160027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181486699",
+        "Cluster_ID": 4,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.116089,
+          52.111613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181487725",
+        "Cluster_ID": 44,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.013171,
+          52.281867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181489378",
+        "Cluster_ID": 49,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.972584,
+          52.207111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181490149",
+        "Cluster_ID": 8,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.990996,
+          52.24327999999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181490502",
+        "Cluster_ID": 33,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.002596,
+          52.189249000000004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181490990",
+        "Cluster_ID": 48,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.062436,
+          52.315738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181496153",
+        "Cluster_ID": 26,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.983776,
+          52.22223100000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181496930",
+        "Cluster_ID": 27,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.081798,
+          52.29436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181498776",
+        "Cluster_ID": 13,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.040506999999998,
+          52.236378
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181500041",
+        "Cluster_ID": 22,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.135493,
+          52.24139099999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181500392",
+        "Cluster_ID": 41,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.107349,
+          52.23405799999998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181500664",
+        "Cluster_ID": 23,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.07218,
+          52.162124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181500912",
+        "Cluster_ID": 29,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.998064,
+          52.23967999999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181501706",
+        "Cluster_ID": 16,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.977604,
+          52.23077800000001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181502379",
+        "Cluster_ID": 51,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.057071,
+          52.19298699999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181504056",
+        "Cluster_ID": 44,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.013293,
+          52.281617999999995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181504759",
+        "Cluster_ID": 63,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.01812,
+          52.152363999999984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181505838",
+        "Cluster_ID": 50,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.924036,
+          52.249502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181506031",
+        "Cluster_ID": 16,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.98164,
+          52.228796
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181507721",
+        "Cluster_ID": 55,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.939227,
+          52.28159099999999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181508205",
+        "Cluster_ID": 13,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.0309,
+          52.235262
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181508508",
+        "Cluster_ID": 47,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.990796,
+          52.177311
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181508582",
+        "Cluster_ID": 48,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.058964,
+          52.302938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181509039",
+        "Cluster_ID": 31,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.051053,
+          52.228631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181509453",
+        "Cluster_ID": 35,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.090124,
+          52.247267
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "station",
+        "station_id": "181509813",
+        "Cluster_ID": 63,
+        "bikeRacks": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.018404,
+          52.143547
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border_line",
+        "Cluster_ID": 5,
+        "number_of_stations": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            20.803693000000003,
+            52.29455600000001
+          ],
+          [
+            20.803904,
+            52.29472
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 6,
+        "number_of_stations": 7
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.002811,
+              52.23373
+            ],
+            [
+              21.010179,
+              52.23293400000001
+            ],
+            [
+              21.013565,
+              52.235910999999994
+            ],
+            [
+              21.011929,
+              52.23970099999999
+            ],
+            [
+              21.006791,
+              52.238433
+            ],
+            [
+              21.003731,
+              52.235858
+            ],
+            [
+              21.002811,
+              52.23373
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 7,
+        "number_of_stations": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.0332,
+              52.217448999999995
+            ],
+            [
+              21.036687,
+              52.222418
+            ],
+            [
+              21.034387,
+              52.22211300000001
+            ],
+            [
+              21.0332,
+              52.217448999999995
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 8,
+        "number_of_stations": 8
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              20.983458,
+              52.248553
+            ],
+            [
+              20.987351,
+              52.24354499999999
+            ],
+            [
+              20.993004,
+              52.242178
+            ],
+            [
+              20.994892,
+              52.249051999999985
+            ],
+            [
+              20.983458,
+              52.248553
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 9,
+        "number_of_stations": 4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.090726,
+              52.22230700000001
+            ],
+            [
+              21.10133,
+              52.223494999999986
+            ],
+            [
+              21.094524,
+              52.229435
+            ],
+            [
+              21.090726,
+              52.22230700000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border_line",
+        "Cluster_ID": 10,
+        "number_of_stations": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            21.10925,
+            52.16479
+          ],
+          [
+            21.11556,
+            52.16912399999999
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 11,
+        "number_of_stations": 9
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.016717000000003,
+              52.23937999999999
+            ],
+            [
+              21.017543,
+              52.236883999999996
+            ],
+            [
+              21.023082,
+              52.234244
+            ],
+            [
+              21.026118000000004,
+              52.233239999999995
+            ],
+            [
+              21.028205,
+              52.241306
+            ],
+            [
+              21.024259,
+              52.241907
+            ],
+            [
+              21.016717000000003,
+              52.23937999999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 12,
+        "number_of_stations": 5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.03537,
+              52.25839
+            ],
+            [
+              21.03998,
+              52.257958
+            ],
+            [
+              21.046161,
+              52.263298
+            ],
+            [
+              21.037614,
+              52.26144899999999
+            ],
+            [
+              21.03537,
+              52.25839
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 13,
+        "number_of_stations": 8
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.030033,
+              52.23401899999999
+            ],
+            [
+              21.034099,
+              52.234788
+            ],
+            [
+              21.040506999999998,
+              52.236378
+            ],
+            [
+              21.043758,
+              52.237207999999995
+            ],
+            [
+              21.034262,
+              52.238747
+            ],
+            [
+              21.031269,
+              52.23920499999999
+            ],
+            [
+              21.030033,
+              52.23401899999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 14,
+        "number_of_stations": 10
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              20.989825,
+              52.225334999999994
+            ],
+            [
+              20.997524,
+              52.224146000000005
+            ],
+            [
+              21.006754,
+              52.225933999999995
+            ],
+            [
+              21.005454,
+              52.22904599999999
+            ],
+            [
+              21.003676,
+              52.23097799999999
+            ],
+            [
+              20.997123,
+              52.232627999999984
+            ],
+            [
+              20.993996,
+              52.22983000000001
+            ],
+            [
+              20.989825,
+              52.225334999999994
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 15,
+        "number_of_stations": 6
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.02328,
+              52.25385099999999
+            ],
+            [
+              21.031117,
+              52.250633
+            ],
+            [
+              21.038137,
+              52.25208799999999
+            ],
+            [
+              21.035691,
+              52.254294
+            ],
+            [
+              21.02328,
+              52.25385099999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 16,
+        "number_of_stations": 7
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              20.969639,
+              52.22852199999999
+            ],
+            [
+              20.98164,
+              52.228796
+            ],
+            [
+              20.98569,
+              52.22988699999999
+            ],
+            [
+              20.980406,
+              52.232987
+            ],
+            [
+              20.969639,
+              52.22852199999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border_line",
+        "Cluster_ID": 17,
+        "number_of_stations": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            21.223424,
+            52.246276
+          ],
+          [
+            21.224155,
+            52.253523
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border_line",
+        "Cluster_ID": 18,
+        "number_of_stations": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            21.205074,
+            52.159678
+          ],
+          [
+            21.216018,
+            52.162519
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 19,
+        "number_of_stations": 10
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.010973,
+              52.229939
+            ],
+            [
+              21.012852,
+              52.223502999999994
+            ],
+            [
+              21.015821,
+              52.22294300000001
+            ],
+            [
+              21.020786,
+              52.223815
+            ],
+            [
+              21.030369,
+              52.230141
+            ],
+            [
+              21.016738000000004,
+              52.231055999999995
+            ],
+            [
+              21.010973,
+              52.229939
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 20,
+        "number_of_stations": 9
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.004555,
+              52.22067599999999
+            ],
+            [
+              21.004886,
+              52.216651
+            ],
+            [
+              21.021057,
+              52.213238
+            ],
+            [
+              21.022464,
+              52.21840399999999
+            ],
+            [
+              21.017846,
+              52.22022899999999
+            ],
+            [
+              21.00811,
+              52.222683
+            ],
+            [
+              21.004555,
+              52.22067599999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 21,
+        "number_of_stations": 10
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              20.999927,
+              52.24454199999999
+            ],
+            [
+              21.001627,
+              52.244229
+            ],
+            [
+              21.006692,
+              52.243570999999996
+            ],
+            [
+              21.014079999999996,
+              52.243597
+            ],
+            [
+              21.019663,
+              52.247972
+            ],
+            [
+              21.002749,
+              52.251549
+            ],
+            [
+              20.999927,
+              52.24454199999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border_line",
+        "Cluster_ID": 22,
+        "number_of_stations": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            21.135493,
+            52.24139099999999
+          ],
+          [
+            21.147235,
+            52.23828
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 23,
+        "number_of_stations": 5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.07218,
+              52.162124
+            ],
+            [
+              21.072325,
+              52.16062599999999
+            ],
+            [
+              21.073689,
+              52.155438999999994
+            ],
+            [
+              21.086449,
+              52.15937399999999
+            ],
+            [
+              21.083933,
+              52.16558799999999
+            ],
+            [
+              21.07218,
+              52.162124
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 24,
+        "number_of_stations": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              20.932627,
+              52.27094099999999
+            ],
+            [
+              20.942087,
+              52.269484
+            ],
+            [
+              20.950418,
+              52.27064399999999
+            ],
+            [
+              20.932627,
+              52.27094099999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 25,
+        "number_of_stations": 4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.040962,
+              52.292359
+            ],
+            [
+              21.048282,
+              52.291748
+            ],
+            [
+              21.056987000000003,
+              52.292431
+            ],
+            [
+              21.042527,
+              52.300027
+            ],
+            [
+              21.040962,
+              52.292359
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 26,
+        "number_of_stations": 8
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              20.966339,
+              52.218453999999994
+            ],
+            [
+              20.971361,
+              52.217217999999995
+            ],
+            [
+              20.987948,
+              52.21664100000001
+            ],
+            [
+              20.986629,
+              52.222216
+            ],
+            [
+              20.983776,
+              52.22223100000001
+            ],
+            [
+              20.979201,
+              52.22205999999999
+            ],
+            [
+              20.966339,
+              52.218453999999994
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 27,
+        "number_of_stations": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.081798,
+              52.29436
+            ],
+            [
+              21.087269,
+              52.302987
+            ],
+            [
+              21.081804,
+              52.294563999999994
+            ],
+            [
+              21.081798,
+              52.29436
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 28,
+        "number_of_stations": 6
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.050553000000004,
+              52.13760399999999
+            ],
+            [
+              21.056155999999998,
+              52.131433
+            ],
+            [
+              21.06548,
+              52.13109299999999
+            ],
+            [
+              21.074796,
+              52.133264
+            ],
+            [
+              21.066076,
+              52.142018
+            ],
+            [
+              21.056819,
+              52.140391
+            ],
+            [
+              21.050553000000004,
+              52.13760399999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 29,
+        "number_of_stations": 10
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              20.977868,
+              52.244113999999996
+            ],
+            [
+              20.990512,
+              52.234494999999995
+            ],
+            [
+              20.996607,
+              52.23571499999999
+            ],
+            [
+              21.000301,
+              52.23957099999999
+            ],
+            [
+              20.977868,
+              52.244113999999996
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 30,
+        "number_of_stations": 10
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.042731,
+              52.247313999999996
+            ],
+            [
+              21.047646,
+              52.24723099999999
+            ],
+            [
+              21.056658,
+              52.24713599999999
+            ],
+            [
+              21.058534,
+              52.25835099999999
+            ],
+            [
+              21.056571,
+              52.25892399999999
+            ],
+            [
+              21.0529,
+              52.25965
+            ],
+            [
+              21.043284,
+              52.254533
+            ],
+            [
+              21.042911,
+              52.24986500000001
+            ],
+            [
+              21.042731,
+              52.247313999999996
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 31,
+        "number_of_stations": 10
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.044296,
+              52.227712
+            ],
+            [
+              21.060062,
+              52.22585
+            ],
+            [
+              21.071289,
+              52.225197
+            ],
+            [
+              21.064774,
+              52.23659800000001
+            ],
+            [
+              21.050845,
+              52.23873300000001
+            ],
+            [
+              21.044296,
+              52.227712
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 32,
+        "number_of_stations": 4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.140828999999997,
+              52.22486199999999
+            ],
+            [
+              21.151167,
+              52.214226999999994
+            ],
+            [
+              21.162012,
+              52.219459
+            ],
+            [
+              21.149214,
+              52.22305399999999
+            ],
+            [
+              21.140828999999997,
+              52.22486199999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 33,
+        "number_of_stations": 6
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              20.982139,
+              52.194579
+            ],
+            [
+              20.987082000000004,
+              52.19183600000001
+            ],
+            [
+              21.002596,
+              52.189249000000004
+            ],
+            [
+              21.002554,
+              52.195747
+            ],
+            [
+              20.983372,
+              52.198136999999996
+            ],
+            [
+              20.982139,
+              52.194579
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 34,
+        "number_of_stations": 10
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              20.960551,
+              52.259323
+            ],
+            [
+              20.968231,
+              52.256314999999994
+            ],
+            [
+              20.9896,
+              52.26450199999999
+            ],
+            [
+              20.983366,
+              52.269408
+            ],
+            [
+              20.97271,
+              52.271419999999985
+            ],
+            [
+              20.963703,
+              52.26686200000001
+            ],
+            [
+              20.960551,
+              52.259323
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 35,
+        "number_of_stations": 9
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.06868,
+              52.2464
+            ],
+            [
+              21.07116,
+              52.242281000000006
+            ],
+            [
+              21.081368,
+              52.23553400000001
+            ],
+            [
+              21.085576,
+              52.233751
+            ],
+            [
+              21.092105,
+              52.249683999999995
+            ],
+            [
+              21.077598,
+              52.25039999999999
+            ],
+            [
+              21.06868,
+              52.2464
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 36,
+        "number_of_stations": 10
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.009334,
+              52.25411199999999
+            ],
+            [
+              21.029537999999995,
+              52.256355
+            ],
+            [
+              21.030544,
+              52.26138099999999
+            ],
+            [
+              21.031197,
+              52.26549899999999
+            ],
+            [
+              21.021278,
+              52.26318199999999
+            ],
+            [
+              21.015574,
+              52.261437
+            ],
+            [
+              21.009982,
+              52.255877
+            ],
+            [
+              21.009334,
+              52.25411199999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 37,
+        "number_of_stations": 6
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              20.955493,
+              52.23766200000001
+            ],
+            [
+              20.965197,
+              52.233341
+            ],
+            [
+              20.972332,
+              52.236881
+            ],
+            [
+              20.962463,
+              52.246037
+            ],
+            [
+              20.9568,
+              52.247584999999994
+            ],
+            [
+              20.955493,
+              52.23766200000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 38,
+        "number_of_stations": 8
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              20.929213,
+              52.241493
+            ],
+            [
+              20.934782,
+              52.234223
+            ],
+            [
+              20.940959,
+              52.23368199999999
+            ],
+            [
+              20.946009,
+              52.240004
+            ],
+            [
+              20.942922,
+              52.24659499999999
+            ],
+            [
+              20.938351,
+              52.25139099999999
+            ],
+            [
+              20.929213,
+              52.241493
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border_line",
+        "Cluster_ID": 39,
+        "number_of_stations": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            20.978694,
+            52.28793999999999
+          ],
+          [
+            20.985734,
+            52.277729
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 40,
+        "number_of_stations": 8
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              20.998929,
+              52.205801999999984
+            ],
+            [
+              20.999690000000005,
+              52.20177
+            ],
+            [
+              21.012138,
+              52.19941599999999
+            ],
+            [
+              21.024098,
+              52.199505
+            ],
+            [
+              21.023103,
+              52.20551799999999
+            ],
+            [
+              21.003437000000005,
+              52.21267099999999
+            ],
+            [
+              20.998929,
+              52.205801999999984
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 41,
+        "number_of_stations": 10
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.09975,
+              52.23483
+            ],
+            [
+              21.10624,
+              52.22973999999999
+            ],
+            [
+              21.126986,
+              52.23393
+            ],
+            [
+              21.107789,
+              52.24934199999999
+            ],
+            [
+              21.101847,
+              52.24696999999999
+            ],
+            [
+              21.09975,
+              52.23483
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 42,
+        "number_of_stations": 7
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.005914,
+              52.171049999999994
+            ],
+            [
+              21.025731,
+              52.17331299999999
+            ],
+            [
+              21.02538,
+              52.18648
+            ],
+            [
+              21.017589,
+              52.188896
+            ],
+            [
+              21.00984,
+              52.18399200000001
+            ],
+            [
+              21.005914,
+              52.171049999999994
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 43,
+        "number_of_stations": 4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.041258,
+              52.17034
+            ],
+            [
+              21.062015,
+              52.175434
+            ],
+            [
+              21.068535,
+              52.18147400000001
+            ],
+            [
+              21.049562,
+              52.17791600000001
+            ],
+            [
+              21.041258,
+              52.17034
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 44,
+        "number_of_stations": 8
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.013171,
+              52.281867
+            ],
+            [
+              21.013293,
+              52.281617999999995
+            ],
+            [
+              21.025853,
+              52.281231
+            ],
+            [
+              21.031009,
+              52.288592
+            ],
+            [
+              21.024342000000004,
+              52.29836399999998
+            ],
+            [
+              21.021098,
+              52.301489
+            ],
+            [
+              21.013171,
+              52.281867
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 45,
+        "number_of_stations": 10
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.028076,
+              52.162258
+            ],
+            [
+              21.033253,
+              52.14950600000001
+            ],
+            [
+              21.038362,
+              52.14272
+            ],
+            [
+              21.044813,
+              52.14273500000001
+            ],
+            [
+              21.056392,
+              52.152232999999995
+            ],
+            [
+              21.038381,
+              52.162401
+            ],
+            [
+              21.028076,
+              52.162258
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border_line",
+        "Cluster_ID": 46,
+        "number_of_stations": 2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            21.168801,
+            52.205017
+          ],
+          [
+            21.191126,
+            52.20743800000001
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 47,
+        "number_of_stations": 8
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              20.989702,
+              52.18546700000001
+            ],
+            [
+              20.992412,
+              52.16369999999999
+            ],
+            [
+              21.001639000000004,
+              52.178777000000004
+            ],
+            [
+              20.989702,
+              52.18546700000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 48,
+        "number_of_stations": 8
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.056547,
+              52.324196
+            ],
+            [
+              21.058964,
+              52.302938
+            ],
+            [
+              21.07802,
+              52.310636
+            ],
+            [
+              21.056547,
+              52.324196
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 49,
+        "number_of_stations": 9
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              20.959666,
+              52.19247099999998
+            ],
+            [
+              20.98209,
+              52.201765
+            ],
+            [
+              20.985098,
+              52.20519699999999
+            ],
+            [
+              20.984756,
+              52.210772000000006
+            ],
+            [
+              20.975913,
+              52.210971
+            ],
+            [
+              20.96311,
+              52.208386000000004
+            ],
+            [
+              20.959666,
+              52.19247099999998
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 50,
+        "number_of_stations": 7
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              20.898614,
+              52.258245
+            ],
+            [
+              20.92013,
+              52.24881899999999
+            ],
+            [
+              20.924036,
+              52.249502
+            ],
+            [
+              20.932336999999997,
+              52.25758999999999
+            ],
+            [
+              20.923923,
+              52.260895000000005
+            ],
+            [
+              20.898614,
+              52.258245
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 51,
+        "number_of_stations": 7
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.036893,
+              52.201936
+            ],
+            [
+              21.049883,
+              52.188286000000005
+            ],
+            [
+              21.057071,
+              52.19298699999999
+            ],
+            [
+              21.066342,
+              52.20876299999999
+            ],
+            [
+              21.047833,
+              52.207727999999996
+            ],
+            [
+              21.036893,
+              52.201936
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 52,
+        "number_of_stations": 10
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.037949,
+              52.269040999999994
+            ],
+            [
+              21.058568000000005,
+              52.26688899999999
+            ],
+            [
+              21.07698,
+              52.27347
+            ],
+            [
+              21.07535,
+              52.28666200000001
+            ],
+            [
+              21.062266,
+              52.28347600000001
+            ],
+            [
+              21.043095,
+              52.273679
+            ],
+            [
+              21.037949,
+              52.269040999999994
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 53,
+        "number_of_stations": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              20.915914,
+              52.20564399999999
+            ],
+            [
+              20.935315,
+              52.201215999999995
+            ],
+            [
+              20.946434,
+              52.208711
+            ],
+            [
+              20.915914,
+              52.20564399999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 54,
+        "number_of_stations": 5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              20.917589,
+              52.22059099999999
+            ],
+            [
+              20.931780000000003,
+              52.22156999999999
+            ],
+            [
+              20.956759,
+              52.22762199999998
+            ],
+            [
+              20.942745,
+              52.227229
+            ],
+            [
+              20.917589,
+              52.22059099999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 55,
+        "number_of_stations": 10
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              20.923405,
+              52.281063
+            ],
+            [
+              20.94813,
+              52.276877
+            ],
+            [
+              20.961667,
+              52.276157000000005
+            ],
+            [
+              20.96508,
+              52.282178
+            ],
+            [
+              20.929556,
+              52.29097399999999
+            ],
+            [
+              20.923405,
+              52.281063
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 56,
+        "number_of_stations": 7
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              20.979874,
+              52.25359399999999
+            ],
+            [
+              20.985705,
+              52.25147099999999
+            ],
+            [
+              20.998085,
+              52.25415999999999
+            ],
+            [
+              21.002067,
+              52.26787499999999
+            ],
+            [
+              20.979874,
+              52.25359399999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 57,
+        "number_of_stations": 7
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              20.868969,
+              52.19167800000001
+            ],
+            [
+              20.890648,
+              52.186994
+            ],
+            [
+              20.899944,
+              52.190637999999986
+            ],
+            [
+              20.901136,
+              52.194004
+            ],
+            [
+              20.901082,
+              52.19421299999998
+            ],
+            [
+              20.887875,
+              52.206210999999996
+            ],
+            [
+              20.868969,
+              52.19167800000001
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 58,
+        "number_of_stations": 6
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.149855,
+              52.271148
+            ],
+            [
+              21.157396000000002,
+              52.257579
+            ],
+            [
+              21.15805,
+              52.256710999999996
+            ],
+            [
+              21.168017,
+              52.25300099999999
+            ],
+            [
+              21.177609,
+              52.262273
+            ],
+            [
+              21.149855,
+              52.271148
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 59,
+        "number_of_stations": 4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              20.929504000000005,
+              52.302867
+            ],
+            [
+              20.950369999999996,
+              52.290173
+            ],
+            [
+              20.958327,
+              52.296226
+            ],
+            [
+              20.929504000000005,
+              52.302867
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 60,
+        "number_of_stations": 6
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              20.937924,
+              52.322853
+            ],
+            [
+              20.951710000000002,
+              52.316765
+            ],
+            [
+              20.965532,
+              52.313298
+            ],
+            [
+              20.971296,
+              52.32112699999999
+            ],
+            [
+              20.94184,
+              52.332605
+            ],
+            [
+              20.937924,
+              52.322853
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 61,
+        "number_of_stations": 3
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              20.989167,
+              52.30319799999999
+            ],
+            [
+              21.008012,
+              52.320309
+            ],
+            [
+              21.000138,
+              52.315243999999986
+            ],
+            [
+              20.989167,
+              52.30319799999999
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 62,
+        "number_of_stations": 5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              20.897887,
+              52.220788999999996
+            ],
+            [
+              20.91509,
+              52.22868
+            ],
+            [
+              20.913805,
+              52.239503
+            ],
+            [
+              20.912148,
+              52.24250200000001
+            ],
+            [
+              20.897887,
+              52.220788999999996
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_type": "cluster_border",
+        "Cluster_ID": 63,
+        "number_of_stations": 4
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.01812,
+              52.152363999999984
+            ],
+            [
+              21.018331,
+              52.13247899999999
+            ],
+            [
+              21.018404,
+              52.143547
+            ],
+            [
+              21.018196,
+              52.153378
+            ],
+            [
+              21.01812,
+              52.152363999999984
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
